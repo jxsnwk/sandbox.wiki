@@ -1,4 +1,3 @@
-# 目次
 ## CoC
 * [ハウスルール](https://github.com/jxsnwk/sandbox/wiki/coc_house)
 
