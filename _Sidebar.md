@@ -1,3 +1,6 @@
+* [シナリオ一覧](https://github.com/jxsnwk/sandbox/wiki/scenario_list)
+* [シナリオ概要](https://github.com/jxsnwk/sandbox/wiki/scenario_symmary)
+
 ## CoC
 * [ハウスルール](https://github.com/jxsnwk/sandbox/wiki/coc_house)
 
