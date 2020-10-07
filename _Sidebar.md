@@ -1,5 +1,4 @@
-* [シナリオ一覧](https://github.com/jxsnwk/sandbox/wiki/scenario_list)
-* [シナリオ概要](https://github.com/jxsnwk/sandbox/wiki/scenario_symmary)
+* [シナリオ概要一覧](https://github.com/jxsnwk/sandbox/wiki/scenario_list)
 
 
 ## CoC
