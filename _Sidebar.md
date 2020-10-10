@@ -7,5 +7,5 @@
 
 ## インセイン
 * [ハウスルール](https://github.com/jxsnwk/sandbox/wiki/inSANe_house)
-* [アビリティ](https://github.com/jxsnwk/sandbox/wiki/inSANe)
+* [データ類](https://github.com/jxsnwk/sandbox/wiki/inSANe)
 
