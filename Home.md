@@ -5,6 +5,7 @@
 
 ## CoC
 * [ハウスルール](https://github.com/jxsnwk/sandbox/wiki/coc_house)
+* [データ類](https://github.com/jxsnwk/sandbox/wiki/coc)
 
 ## インセイン
 * [ハウスルール](https://github.com/jxsnwk/sandbox/wiki/inSANe_house)
