@@ -1,6 +1,6 @@
 # 特徴表(2015)
 <details>
-<summary>
+<summary>一覧
 </summary>
 
 |1d6|1d10|特徴名|効果|
