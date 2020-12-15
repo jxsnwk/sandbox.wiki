@@ -215,7 +215,7 @@ NPCが、指名手配されていたのだから。　
 
 </details>
 
-## #name#（準備中）
+## #name#
 <details>
 <summary>現代・探索・タイマン/ソロ　  
 
