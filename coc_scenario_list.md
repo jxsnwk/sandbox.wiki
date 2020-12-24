@@ -968,6 +968,7 @@ HO2≧HO4>HO1    ？HO3（現在未知数）　
 <details>
 <summary>秘匿しない秘匿HOあり・RP　  
 
+４名/3〜4時間  
 推奨：自分に必要そうだと思った技能</summary>
 
 クトゥルフ神話 TRPG   
