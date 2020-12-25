@@ -7,6 +7,7 @@
 [・1名~](https://github.com/jxsnwk/sandbox/wiki/coc_scenario_list#1%E5%90%8D-1)
 [・2名](https://github.com/jxsnwk/sandbox/wiki/coc_scenario_list#2%E5%90%8D)
 [・2名~](https://github.com/jxsnwk/sandbox/wiki/coc_scenario_list#2%E5%90%8D-1)
+[・3名~](https://github.com/jxsnwk/sandbox/wiki/coc_scenario_list#3%E5%90%8D-1)
 [・4名](https://github.com/jxsnwk/sandbox/wiki/coc_scenario_list#4%E5%90%8D)
 
 
