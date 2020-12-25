@@ -3,6 +3,12 @@
 時間はオンセの場合。テキセでやる場合は*3した時間が目安。  
 　  
 [・1名](https://github.com/jxsnwk/sandbox/wiki/coc_scenario_list#1%E5%90%8D)
+[・1or2名](https://github.com/jxsnwk/sandbox/wiki/coc_scenario_list#1or2%E5%90%8D)
+[・1名~](https://github.com/jxsnwk/sandbox/wiki/coc_scenario_list#1%E5%90%8D-1)
+[・2名](https://github.com/jxsnwk/sandbox/wiki/coc_scenario_list#2%E5%90%8D)
+[・2名~](https://github.com/jxsnwk/sandbox/wiki/coc_scenario_list#2%E5%90%8D-1)
+[・4名](https://github.com/jxsnwk/sandbox/wiki/coc_scenario_list#4%E5%90%8D)
+
 
 # ・1名
 
