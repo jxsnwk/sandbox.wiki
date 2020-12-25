@@ -376,7 +376,7 @@ NPCが、指名手配されていたのだから。　
 
 # ・1or2名　  
 
-## Life of fire（準備中）
+## Life of fire
 <details>
 <summary>現代日本　  
 
