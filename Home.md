@@ -9,6 +9,7 @@
 * [ハウスルール](https://github.com/jxsnwk/sandbox/wiki/inSANe_house)
 * [データ類](https://github.com/jxsnwk/sandbox/wiki/inSANe)
 * [シナリオ概要一覧](https://github.com/jxsnwk/sandbox/wiki/inSANe_scenario_list)
+* [サマリー](https://github.com/jxsnwk/sandbox/wiki/inSANe_summary)
 
 ## ステラナイツ
 * [キャラメイク](https://github.com/jxsnwk/sandbox/wiki/otameshi_naitsu)
