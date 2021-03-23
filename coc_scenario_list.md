@@ -7,7 +7,8 @@
 [・1名~](https://github.com/jxsnwk/sandbox/wiki/coc_scenario_list#1%E5%90%8D-1)
 [・2名](https://github.com/jxsnwk/sandbox/wiki/coc_scenario_list#2%E5%90%8D)
 [・2名~](https://github.com/jxsnwk/sandbox/wiki/coc_scenario_list#2%E5%90%8D-1)
-[・3名~](https://github.com/jxsnwk/sandbox/wiki/coc_scenario_list#3%E5%90%8D)
+[・3名](https://github.com/jxsnwk/sandbox/wiki/coc_scenario_list#3%E5%90%8D)
+[・3名~](https://github.com/jxsnwk/sandbox/wiki/coc_scenario_list#3%E5%90%8D−1)
 [・4名](https://github.com/jxsnwk/sandbox/wiki/coc_scenario_list#4%E5%90%8D)
 
 
@@ -1514,6 +1515,40 @@ NPC：新谷映助(アラタニ エイスケ/27歳)について
 
 　  
 　  
+
+# ・3名　   
+## エラー品を売る店
+<details>
+<summary>現代・探索
+
+3名/3～4時間/目星</summary>
+
+**「エラー品を売る店」**
+  
+**▽人数**：3名  
+**▽傾向**：現代・探索  
+**▽所要時間**：3～4時間  
+**▽推奨技能**：目星  
+　  
+**【概要】**  
+探索者たちは切手のコレクションを趣味にしている。多くのコレクターと同じように、ありふれた普通の切手を集めるだけでは満足ができない。例えば昔の記念切手や、印刷・断裁に瑕疵（不備）があったまま流通に乗ってしまった【エラー品】には特に目がなかった。　  
+好事家が集うコミュニティでの有名人だった荻村という男が、手持ちのコレクションを一部放出するというので、かねてから欲していた切手をそれぞれ競り落としたのだが……。　  
+　  
+　  
+**【探索者HO】**  
+探索者は切手のコレクターだ。
+
+　  
+　  
+
+
+</details>
+
+
+
+　  
+
+
 # ・3名～　   
 ## 知の代償
 <details>
