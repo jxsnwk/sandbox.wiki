@@ -1,6 +1,7 @@
 # ▽クトゥルフ_シナリオ概要一覧　  
 ☆→お部屋ないけど回していい？、；→お部屋はあるけど回せるんか？、「タイマン」のみ記載→うちよそ寄り  
 時間はオンセの場合。テキセでやる場合は*3した時間が目安。  
+（未準備）：準備予定がないもの　（準備中）：準備予定があるもの　未準備のもので気になる物がある場合、お声掛けいただけると幸い。  
 　  
 [・1名](https://github.com/jxsnwk/sandbox/wiki/coc_scenario_list#1%E5%90%8D)
 [・1or2名](https://github.com/jxsnwk/sandbox/wiki/coc_scenario_list#1or2%E5%90%8D)
