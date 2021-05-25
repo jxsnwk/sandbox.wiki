@@ -11,6 +11,7 @@
 [・3名](https://github.com/jxsnwk/sandbox/wiki/coc_scenario_list#3%E5%90%8D)
 [・3名~](https://github.com/jxsnwk/sandbox/wiki/coc_scenario_list#3%E5%90%8D-1)
 [・4名](https://github.com/jxsnwk/sandbox/wiki/coc_scenario_list#4%E5%90%8D)
+[・年齢制限有](https://github.com/jxsnwk/sandbox/wiki/coc_scenario_list#%E5%B9%B4%E9%BD%A2%E5%88%B6%E9%99%90%E6%9C%89)
 
 
 # ・1名
