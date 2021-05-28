@@ -812,7 +812,7 @@ PCを殺したい／殺すことに躊躇いがない　
 </details>
 
 
-## DEAR MY SUPER DARLING(準備中)
+## DEAR MY SUPER DARLING
 <details>
 <summary>現代日本・ギャグシ・タイマン/うちよそ
 
