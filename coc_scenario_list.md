@@ -1048,7 +1048,7 @@ PCを殺したい／殺すことに躊躇いがない　
 
 </details>
 
-## dropout despair（ドロップアウトディスパイア）（準備中)
+## dropout despair（ドロップアウトディスパイア）
 <details>
 <summary>現代・アウトローシティ・HOあり・タイマンorコンビ  
 
